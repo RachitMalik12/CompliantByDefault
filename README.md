@@ -179,6 +179,10 @@ See [Architecture Documentation](docs/architecture.md) for detailed design.
 
 ## 📦 Project Structure
 
+- `backend/`: Python/FastAPI backend that scans repositories, analyzes findings, and generates reports, exposed through a REST API and a CLI
+- `docs/`: Project documentation covering architecture, the API spec, and feature designs, plus screenshots
+- `frontend/`: Next.js web interface with the pages, components, and API client for running scans and viewing reports
+
 ```
 CompliantByDefault/
 ├── backend/
