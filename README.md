@@ -364,6 +364,14 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
+## 📁 Project Structure
+
+- **backend/** — Python scanning engine, Gemini AI analysis, and REST API
+- **frontend/** — Next.js web dashboard for running scans and viewing reports
+- **docs/** — Documentation, presentation materials, and screenshots
+
+---
+
 ## 📞 Support
 
 - **Documentation**: See `/docs` folder
